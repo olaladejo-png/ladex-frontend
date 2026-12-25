@@ -38,13 +38,13 @@ export const metadata: Metadata = {
     locale: "en_NG",
     siteName: "Ladex Group",
     url: "https://ladexgroup.com",
-    title: "Ladex Group – Quality Without Compromise. Europe to the World.",
+    title: "Ladex Group – Quality Without Compromise. ",
     description:
       "We supply high-quality European equipment and technical solutions for infrastructure and industrial projects worldwide, with a strong focus on Nigeria and West Africa.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ladex Group – Europe to the World.",
+    title: "Ladex Group – Quality Without Compromise.",
     description:
       "We supply high-quality European equipment and technical solutions for infrastructure and industrial projects worldwide, with a strong focus on Nigeria and West Africa.",
   },
