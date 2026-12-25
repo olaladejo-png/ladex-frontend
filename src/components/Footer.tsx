@@ -193,7 +193,7 @@ export default function Footer({ settings }: FooterProps) {
 
         <div className="container">
           <div className="footer-bottom">
-            <span>© {year} Ladex Group. All rights reserved. Registered in Germany.</span>
+            <span>© {year} Ladex Group. All rights reserved.</span>
             <div className="footer-bottom-links">
               <Link href="/contact">Contact Us</Link>
               <Link href="/about">About</Link>
