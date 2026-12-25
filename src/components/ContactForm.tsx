@@ -3,11 +3,11 @@
 import { useState } from 'react';
 
 const SERVICES = [
-  'Equipment Sourcing and Supply',
-  'Technical Representation',
-  'Engineering Consulting & Project Support',
-  'Inspection & Procurement Services',
-  'Agricultural & Poultry Solutions',
+  'Industrial Supply and Equipment Sourcing',
+  'Engineering Consulting and Technical Support',
+  'Inspection and Procurement Services',
+  'Agricultural Import and Export Solutions',
+  'OEM Representation & Market Support',
 ];
 
 export default function ContactForm() {
