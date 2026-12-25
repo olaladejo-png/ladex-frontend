@@ -8,7 +8,7 @@ import { getGlobalSettings } from "@/lib/api";
 export const metadata: Metadata = {
   title: {
     template: "%s | Ladex Group",
-    default: "Ladex Group – Quality Without Compromise. Europe to the World.",
+    default: "Ladex Group – Quality Without Compromise. LADEX Engineering & Construction Company Limited CAC RC: 9230512",
   },
   description:
     "We supply high-quality European equipment and technical solutions for infrastructure and industrial projects worldwide, with a strong focus on Nigeria and West Africa.",
