@@ -6,7 +6,7 @@ import { getCarousels, getAboutPage, getGlobalSettings } from '@/lib/api';
 import Icon, { IconName } from '@/components/Icon';
 
 export const metadata: Metadata = {
-  title: 'Ladex Group – Quality Without Compromise. Europe to the World.',
+  title: 'Ladex Group – Quality Without Compromise.',
   description: 'We supply high-quality European equipment and technical solutions for infrastructure and industrial projects worldwide, with a strong focus on Nigeria and West Africa.',
 };
 export const revalidate = 60;
