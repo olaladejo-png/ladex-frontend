@@ -5,7 +5,7 @@ import Icon, { IconName } from '@/components/Icon';
 import { getTeamMembers, getAboutPage, getGlobalSettings, getStrapiMediaUrl } from '@/lib/api';
 
 export const metadata: Metadata = {
-  title: 'About Ladex Group – Germany-Based, Africa-Focused',
+  title: 'About Ladex Group – Germany-Based, Global-Focused.',
   description: 'Learn about Ladex Group — our history, management team, mission and commitment to supplying quality European equipment globally.',
 };
 export const revalidate = 60;
@@ -141,7 +141,7 @@ export default async function AboutPage() {
               <span className="breadcrumb-sep">›</span>
               <span style={{ color: '#fff' }}>About Us</span>
             </nav>
-            <h1 className="fade-up">Germany-Based.<br />Africa-Focused.</h1>
+            <h1 className="fade-up">Germany-Based.<br /> Global-Focused.</h1>
             <p className="fade-up stagger-1">Direct access to European supply chains combined with on-ground technical support and delivery coordination globally.</p>
           </div>
         </div>
